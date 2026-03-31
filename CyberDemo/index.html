@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Demo by Madhu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+<h2>Welcome to Madhu's Cyber Demo</h2>
+
+<label for="name">Enter your name:</label><br>
+<input type="text" id="name" placeholder="Type your name" autocomplete="off">
+<br>
+<button id="submitName">Submit</button>
+
+<div id="qrContainer" style="display:none; margin-top:30px; padding:20px; border:2px solid #00ff00; border-radius:4px; max-width:300px; margin-left:auto; margin-right:auto;">
+  <p style="margin-top:0;">Scan this QR code to share:</p>
+  <div id="qrcode" style="display:flex; justify-content:center; background:white; padding:10px; border-radius:4px;"></div>
+  <button id="closeQR" style="margin-top:10px; width:100%;">Close</button>
+</div>
+
+<button id="shareQR" style="display:none; margin-top:20px;">Share QR Code</button>
+
+<div class="disclaimer">
+  ⚠️ This is an ethical cybersecurity awareness demo by <b>Madhu</b>.  
+  All data collected will be used for educational purposes only.
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
